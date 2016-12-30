@@ -1,0 +1,13 @@
+"""Endpoint to list team members.
+"""
+from liberapay.utils import get_participant
+
+[--------------------]
+
+request.allow('GET')
+team = get_participant(state, restrict=False)
+if team.kind != 'group':
+    raise response.error(400)
+
+[--------------------] application/json via json_dump
+team.get_members()

@@ -1,0 +1,117 @@
+# coding: utf8
+from __future__ import absolute_import, division, print_function, unicode_literals
+
+from liberapay.utils import b64decode_s, get_participant, utcnow
+
+[---]
+
+participant = get_participant(state, restrict=True, block_suspended_user=True)
+
+if 'transactionId' in request.qs or 'exchange_id' in request.qs or \
+    request.method == 'POST':
+    # For backward compatibility
+    response.redirect(
+        participant.path('wallet/payin/card/'+request.path['back_to']),
+        code=307
+    )
+
+funded = float('inf')
+donations = participant.get_giving_for_profile()[1]
+weekly = donations - participant.receiving
+if weekly > 0:
+    funded = participant.balance // weekly
+
+back_to = b64decode_s(request.path['back_to'], default=None)
+can_payin = weekly > 0 and funded < 52
+
+if funded > 0 and user == participant:
+    participant.mark_notifications_as_read('low_balance')
+
+title = _("Add money")
+
+[---] text/html
+% extends "templates/panel.html"
+
+% block panel_body
+
+    <p>
+        % if donations == 0
+            {{ _(
+                "You haven't set up any donations yet, once you do you'll be "
+                "prompted to add money to your account."
+            ) }}
+            </p><p>
+            % from "templates/buttons.html" import find_donees with context
+            {{ find_donees() }}
+        % elif weekly <= 0
+            {{ _("Your donations are funded by your income.") }}
+        % elif funded > 0
+            {{ ngettext("Your donations are only funded for another week.",
+                        "Your donations are funded for another {n} weeks.",
+                        funded) }}
+        % else
+            {{ _("You need to transfer money to your wallet to fund your donations.") }}
+        % endif
+    </p>
+
+    % if can_payin
+
+    <p>{{ _("Please choose a payment method:") }}</p>
+
+    <div class="row payment-methods">
+    % from "templates/icons.html" import fontawesome
+
+        <div class="col-sm-6">
+            <div class="panel panel-default"><div class="panel-body overlayed">
+                <p class="payment-icon">{{ fontawesome('credit-card-alt') }}</p>
+                <h4>{{ _("Credit Card") }}<br><small>Visa / Mastercard / CB</small></h4>
+                <p>
+                    {{ _("Easy and instantaneous") }}<br>
+                    {{ _("Fees: {0}% + {1}",
+                         constants.FEE_PAYIN_CARD.var * (constants.FEE_VAT + 1) * 100,
+                         Money(constants.FEE_PAYIN_CARD.fix * (constants.FEE_VAT + 1), 'EUR'),
+                    ) }}
+                </p>
+                <a class="overlay" href="./card/{{ b64encode_s(back_to) }}"></a>
+            </div></div>
+        </div>
+
+        <div class="col-sm-6">
+            <div class="panel panel-default"><div class="panel-body overlayed">
+                <p class="payment-icon">{{ fontawesome('bank') }}</p>
+                <h4>{{ _("Bank Wire") }}<br>
+                    <small>{{ _("To a Euro account") }}</small></h4>
+                <p>
+                    {{ _("Cheaper but cumbersome") }}<br>
+                    {{ _("Fee: {0}%",
+                         constants.FEE_PAYIN_BANK_WIRE.var * (constants.FEE_VAT + 1) * 100) }}
+                </p>
+                <a class="overlay" href="./bankwire/{{ b64encode_s(back_to) }}"></a>
+            </div></div>
+        </div>
+
+    </div>
+
+    <p>{{ _(
+        "The fees are those of our payment processors, Liberapay is only funded "
+        "by the donations to {0}its own account{1}.",
+        '<a href="/Liberapay/">'|safe, '</a>'|safe
+    ) }}</p>
+
+    % if back_to
+        <a href="{{ back_to }}" class="btn btn-default pull-right">{{ _("Go back") }}</a>
+    % endif
+
+    % endif
+
+% endblock
+
+% block under_panel
+% if can_payin
+<p class="alert alert-info">
+    <a href="https://www.mangopay.com/legal-notices/">
+        <img src="{{ website.asset('mangopay/powered-by-mangopay.png') }}" />
+    </a>
+</p>
+% endif
+% endblock

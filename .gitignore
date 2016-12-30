@@ -1,0 +1,14 @@
+env/
+*.egg-info/
+*~
+*.pyc
+local.env
+tests/local.env
+*.egg-info/
+.cache
+.coverage
+.deps
+node_modules/
+.tox/
+htmlcov/
+tests/py/fixtures/TestTranslations.yml

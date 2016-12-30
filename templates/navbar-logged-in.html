@@ -1,0 +1,34 @@
+% from 'templates/avatar-url.html' import avatar_img with context
+
+<li>
+<div class="dropdown dropdown-hover">
+<button class="dropdown-toggle navbar-btn" type="button"
+        data-toggle="dropdown" aria-expanded="true">
+    {{ avatar_img(user) }}
+    <span class="caret"></span>
+</button>
+<ul class="dropdown-menu" role="menu">
+    <li><a href="/{{ user.username }}/edit">{{ _("Profile") }}</a></li>
+    <li><a href="/{{ user.username }}/giving/">{{ _("Giving") }}</a></li>
+    <li><a href="/{{ user.username }}/receiving/">{{ _("Receiving") }}</a></li>
+    <li><a href="/{{ user.username }}/wallet/">{{ _("Wallet") }}</a></li>
+    <li class="level2"><a href="/{{ user.username }}/wallet/payin">{{ _("Add money") }}</a></li>
+    <li class="level2"><a href="/{{ user.username }}/wallet/payout">{{ _("Withdraw money") }}</a></li>
+    <li><a href="/{{ user.username }}/settings/">{{ _("Settings") }}</a></li>
+    <li><a href="/{{ user.username }}/emails/">{{ _("Emails") }}</a></li>
+    <li><a href="/{{ user.username }}/widgets/">{{ _("Widgets") }}</a></li>
+</ul>
+</div>
+</li>
+
+<li><a href="/{{ user.username }}/notifications"
+       title="{{ _('Notifications') }}"
+       class="{{ 'navbar-warning' if user.pending_notifs else '' }}">
+    <span class="glyphicon glyphicon-info-sign"></span>
+    <span class="sr-only">{{ _("Notifications") }}</span>
+    % if user.pending_notifs
+        <span class="pending-notifs">{{ user.pending_notifs }}</span>
+    % endif
+</a></li>
+
+<li>{% include "templates/sign-out.html" %}</li>

@@ -1,0 +1,47 @@
+% macro tip_form(tippee=None, tip=None, inline=False, disabled='')
+    % set pledging = tippee.__class__.__name__ == 'AccountElsewhere'
+    % set tip = tip or user.get_tip_to(tippee.participant or tippee)
+    <form action="/~{{ assert(tip.tippee) }}/tip" method="POST" class="your-tip">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}" />
+        % if inline
+            <input type="hidden" name="back_to" value="{{ request.line.uri }}" />
+            {{ tip_input(tip, disabled, small=True, pledging=pledging) }}
+        % else
+            <h4>{{ _('Your donation') }}</h4>
+            <div class="form-group">
+                {{ tip_input(tip, disabled, pledging=pledging) }}
+            </div>
+            <p>{{ _("Not sure how much to donate? Here are some standard amounts:") }}</p>
+            <div class="buttons">
+            % for msg, amount in constants.STANDARD_TIPS
+                % set amount_str = format_decimal(amount, '#,##0.00')
+                <a class="btn btn-default amount-btn" href="?amount={{ amount_str }}"
+                   rel="nofollow">{{ _(msg, Money(amount, 'EUR')) }}</a>
+            % endfor
+            </div>
+            <br>
+        % endif
+    </form>
+% endmacro
+
+% macro tip_input(tip, disabled='', small=False, pledging=False)
+    <div class="input-group">
+        <div class="input-group-addon">€</div>
+        <input type="text" name="amount" id="amount"
+               class="amount form-control {{ 'input-sm' if small else '' }}"
+               value="{{ request.qs.get('amount') or format_decimal(tip.periodic_amount) }}"
+               {{ disabled }} />
+        % set period = request.qs.get('period') or tip.period
+        <select name="period" class="form-control {{ 'input-sm' if small else '' }}">
+            <option value="weekly">{{ _("per week") }}</option>
+            <option value="monthly" {{ 'selected' if period == 'monthly' }}>{{ _("per month") }}</option>
+            <option value="yearly" {{ 'selected' if period == 'yearly' }}>{{ _("per year") }}</option>
+        </select>
+        <div class="input-group-btn">
+            <button class="btn btn-{{ 'primary' if tip.amount > 0 else 'donate' }}
+                           {{ 'btn-sm' if small else '' }}" {{ disabled }}>{{
+                _("Modify") if tip.amount > 0 else _("Pledge") if pledging else _("Donate")
+            }}</button>
+        </div>
+    </div>
+% endmacro

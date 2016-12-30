@@ -1,0 +1,60 @@
+from datetime import timedelta
+import json
+
+from liberapay.exceptions import AuthRequired
+from liberapay.models.participant import Participant
+from liberapay.utils import b64encode_s
+
+COOKIE_TIMEOUT = timedelta(minutes=5)
+
+[---]
+
+request.allow('POST')
+
+platform = getattr(website.platforms, request.path['platform'], None)
+if platform is None:
+    raise response.error(404)
+
+body = request.body
+try:
+    action, then, user_id = body['action'], body['then'], body['user_id']
+    p_id = body.get('p_id') or ''
+except KeyError:
+    raise response.error(400)
+
+if action not in constants.ELSEWHERE_ACTIONS:
+    raise response.error(400)
+
+if action == 'connect' and user.ANON:
+    raise AuthRequired
+
+p = Participant.from_id(p_id) if p_id else user
+
+team = not p.ANON and p.kind != 'individual' and hasattr(platform, 'is_team_member')
+if team and not user_id:
+    user_id = body.get('user_name')
+    user_id = user_id and '>'+user_id
+
+if user_id or not team or action != 'connect':
+    url, query_id, query_data = platform.get_auth_url(user=user)
+
+    cookie_name = (platform.name+'_'+query_id).encode('ascii')
+    cookie_value = b64encode_s(json.dumps([query_data, action, then, user_id, p_id]))
+    response.set_cookie(cookie_name, cookie_value, expires=COOKIE_TIMEOUT)
+
+    response.redirect(url)
+
+title = _("Which account?")
+
+[---] text/html
+% extends "templates/panel.html"
+
+% block panel_body
+<form action="" method="POST">
+    % include "templates/form-repost.html"
+    <p>{{ _("Please enter the name of the {0} account you would like to connect:",
+            platform.display_name) }}</p>
+    <input class="form-control" name="user_name"
+           placeholder="{{ _('{0} username', platform.display_name) }}" />
+</form>
+% endblock

@@ -1,0 +1,29 @@
+# encoding: utf8
+from __future__ import division, print_function, unicode_literals
+
+from liberapay.utils import get_participant
+
+[-----------------------------------------------------------------------------]
+
+participant = get_participant(state, restrict=False)
+if participant.kind != 'group':
+    raise response.error(403)
+
+title = participant.username
+subhead = _("Income Shares")
+
+[-----------------------------------------------------------------------------]
+% extends "templates/profile.html"
+% from "templates/team-members.html" import team_takes_table with context
+% block content
+
+% set receiving = Money(participant.receiving, "EUR")
+<p>{{ _("{0} receives {1} per week", participant.username, receiving) }}</p>
+
+% if participant.kind == 'group'
+    {{ team_takes_table(participant) }}
+% endif
+
+<a class="btn btn-default" href="..">{{ _("← Go back") }}</a>
+
+% endblock

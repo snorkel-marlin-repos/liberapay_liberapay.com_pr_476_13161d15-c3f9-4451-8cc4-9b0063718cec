@@ -1,0 +1,6 @@
+% extends "templates/base.html"
+{% block heading %}{% endblock %}
+% block subnav
+    % from "templates/nav.html" import nav_explore with context
+    <ul class="nav nav-tabs">{{ nav_explore() }}</ul>
+% endblock

@@ -1,0 +1,2542 @@
+# Korean translations for .
+# Copyright (C) 2016 ORGANIZATION
+# This file is distributed under the same license as the  project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2016.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Liberapay\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"Language-Team: Korean (https://hosted.weblate.org/projects/liberapay/core/ko/)\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.3.4\n"
+
+msgid "Greetings,"
+msgstr "안녕하세요,"
+
+msgid "Something not right? Reply to this email for help."
+msgstr "뭔가 잘못됐나요? 이 이메일에 답변하여 도움을 얻으세요."
+
+msgid "Someone wants to donate to you on Liberapay"
+msgstr "누군가가 Liberapay에서 당신에게 기부하고 싶어합니다"
+
+msgid "Someone wants to donate to you on Liberapay, but you need to fill out the identity form before we can legally start to collect money for you."
+msgstr "누군가가 Liberapay에서 당신을 위해 기부하고 싶어하지만, 저희가 기부를 받아들이기 전에 신원 정보를 입력해야 합니다."
+
+msgid "If you do not wish to receive donations on Liberapay, you can reject them by editing your profile accordingly."
+msgstr "Liberapay에서 기부를 받기 원하지 않는다면, 프로필 설정을 조정함으로써 기부를 거절할 수 있습니다."
+
+msgid "Edit your profile"
+msgstr "프로필 수정하기"
+
+#, python-brace-format
+msgid "You have received {0} this week"
+msgstr "이 주에 {0}을 얻었습니다"
+
+#, python-brace-format
+msgid "{0} were given to you personally."
+msgstr "{0} 이(가) 개인적으로 지급되었습니다."
+
+msgid "You are not a member of any team, so you haven't received any money for participation in teams."
+msgstr "어떤 팀에도 가입하지 않았기 때문에,팀에 참가하는 것으로 돈을 받지 않습니다."
+
+#, python-brace-format
+msgid "No money was given to you for your role in the {0} team."
+msgid_plural "No money was given to you for your roles in the {n} teams you are a member of."
+msgstr[0] "{0} 팀에서 돈이 지급되지 않았습니다."
+
+#, python-brace-format
+msgid "{0} were given to you for your role in the {1} team."
+msgstr "{1} 팀에서 {0} 이 지급되었습니다."
+
+#, python-brace-format
+msgid "{0} were given to you for your roles in the following teams:"
+msgstr "{0} 이(가) 팀에서의 비율에 따라 지급되었습니다:"
+
+#, python-brace-format
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#, python-brace-format
+msgid "You now have {0} in your wallet."
+msgstr "지갑에 {0} 이(가) 있습니다."
+
+msgid "See your account's transaction logs"
+msgstr "계정의 거래 기록을 봅니다"
+
+#, python-brace-format
+msgid "- {0}: {1}"
+msgstr "- {0}: {1}"
+
+msgid "Log in to Liberapay"
+msgstr "Liberapay에 로그인"
+
+#, python-brace-format
+msgid "Someone (hopefully you) requested access to the {0} account on Liberapay."
+msgstr "누군가 (아마도 당신이) Liberapay의 {0} 계정에 접근을 요청했습니다."
+
+msgid "Follow this link to proceed:"
+msgstr "이 링크를 통해 진행하세요:"
+
+#, python-brace-format
+msgid "Please note that the link is only valid for {0}."
+msgstr "이 링크는 {0}까지만 유효합니다."
+
+msgid "It's time to top up your Liberapay wallet"
+msgstr "Liberapay 지갑을 충전할 시간입니다"
+
+#, python-brace-format
+msgid "You have {0} left in your Liberapay wallet, but you need at least {1} to cover your donations next week."
+msgstr "Liberapay 지갑에 {0} 만큼이 남아 있지만 다음 주의 기부를 진행하기 위해서 적어도 {1} 만큼이 필요합니다."
+
+msgid "Bank wire to your Liberapay wallet"
+msgstr "Liberapay 지갑으로 계좌 이체"
+
+msgid "The bank wire to your Liberapay wallet has failed"
+msgstr "Liberapay 지갑으로의 은행 이체가 실패하였습니다"
+
+#, python-brace-format
+msgid "The attempt to transfer {0} from your bank account has failed with the following error message:"
+msgstr "당신의 은행 계좌에서 {0} 만큼을 이체하려는 시도가 실패하였습니다:"
+
+msgid "You can try again, possibly with another payment method, by clicking on the link below:"
+msgstr "다시 시도하거나, 다른 지불 방법을 사용하거나, 아래 링크를 사용해 볼 수 있습니다:"
+
+msgid "The bank wire to your Liberapay wallet has succeeded"
+msgstr "Liberapay로의 계좌 이체가 성공하였습니다"
+
+#, python-brace-format
+msgid "We're happy to report that the transfer from your bank account has succeeded. Of the {0} you sent, {1} went into your Liberapay wallet, and {2} were paid in fees."
+msgstr "은행 계좌에서의 이체가 성공하였음을 알리게 되어 기쁘게 생각합니다. 보내신 금액 {0} 중에서 {1} 만큼이 Liberapay 계좌로 입금되었고 {2} 만큼은 수수료로 지불되었습니다."
+
+msgid "View receipt"
+msgstr "영수증 보기"
+
+#, python-brace-format
+msgid "{0} from {1} has joined Liberapay!"
+msgstr "{1}의 {0} 님이 Liberapay에 가입했습니다!"
+
+#, python-brace-format
+msgid "Your pledge to give {0} every week to {1} will be turned into action now that they have joined Liberapay. Huzzah!"
+msgstr "{1} 님이 Liberapay에 가입하셨으므로 {1}님에게 {0}만큼을 매주 기부하기로 한 약속이 실천됩니다. 오우!"
+
+#, python-brace-format
+msgid "Follow this link to view {0}'s profile:"
+msgstr "링크를 통해 {0} 님의 프로필을 확인하세요:"
+
+msgid "You have been invited to join a team on Liberapay"
+msgstr "Liberapay 내의 팀에 초대되었습니다"
+
+#, python-brace-format
+msgid "{0} has invited you to join the {1} team."
+msgstr "{0} 님이 당신을 {1} 팀에 초대하였습니다."
+
+msgid "See the team's profile"
+msgstr "팀 프로필 보기"
+
+msgid "Accept"
+msgstr "승인"
+
+msgid "Refuse"
+msgstr "거절"
+
+msgid "Connect to Liberapay account?"
+msgstr "Liberapay 계정에 연결할까요?"
+
+#, python-brace-format
+msgid "We've received a request to connect {0} to the {1} account on Liberapay. Sound familiar?"
+msgstr "{0} 을 Liberapay {1} 계정에 연결해 달라는 요청을 받았습니다. 괜찮을까요?"
+
+msgid "Yes, proceed"
+msgstr "네, 진행합니다"
+
+msgid "Follow this link to finish connecting your email:"
+msgstr "이 링크를 클릭해 이메일 연결을 마치세요:"
+
+#, python-brace-format
+msgid "Connecting {0} to {1} on Liberapay"
+msgstr "{0} 계정을 Liberapay {1} 계정과 연결하기"
+
+#, python-brace-format
+msgid "We are connecting {0} to the {1} account on Liberapay. This is a notification sent to {2} because that is the primary email address we have on file."
+msgstr "Liberapay {1} 계정에 이메일 {0} 을(를) 연결하고 있습니다. {2} 이메일 주소가 주 이메일 주소이기 때문에 알림 메일이 발송됩니다."
+
+msgid "Withdrawal initiated"
+msgstr "출금 지시됨"
+
+#, python-brace-format
+msgid "We have initiated a transfer of {0} from your Liberapay wallet to your bank account. Please note that it can take several business days for the transaction to complete."
+msgstr "Liberapay 지갑에서 은행 계좌로 {0} 출금을 지시하였습니다. 거래가 완료될 때까지 수 영업일이 걸릴 수 있음에 유의하세요."
+
+msgid "Withdrawal failure"
+msgstr "출금 실패"
+
+#, python-brace-format
+msgid "We tried to transfer {0} from your Liberapay wallet to your bank account, but the transfer failed with this message:"
+msgstr "Liberapay 지갑에서 은행 계좌로 {0} 을(를) 이체하려고 하였으나 다음 메시지와 함께 실패하였습니다:"
+
+#, python-brace-format
+msgid "You can try again: {0}"
+msgstr "다시 시도할 수 있습니다: {0}"
+
+msgid "Looks like you've found a bug! Sorry for the inconvenience, we'll get it fixed ASAP!"
+msgstr "버그를 발견하신 것 같네요! 불편을 겪게 해드려 죄송합니다. 최대한 빨리 고치겠습니다!"
+
+msgid "When I receive money"
+msgstr "돈을 받을 때"
+
+msgid "When there isn't enough money in my wallet to cover my donations"
+msgstr "지갑에 기부금을 처리할 충분한 금액이 확보되지 않았을 때"
+
+msgid "When a transfer to my bank account is initiated"
+msgstr "은행 계좌로의 송금이 시작되었을 때"
+
+msgid "When a transfer to my bank account fails"
+msgstr "은행 계좌로의 송금이 실패했을 때"
+
+msgid "When someone I pledge to joins Liberapay"
+msgstr "기부하기로 약속한 사람이 Liberapay에 가입했을 때"
+
+msgid "When someone invites me to join a team"
+msgstr "다른 사람이 팀에 가입하도록 초대했을 때"
+
+msgid "When a bank wire transfer to my Liberapay wallet fails"
+msgstr "Liberapay로의 계좌이체가 실패하였을 때"
+
+msgid "When a bank wire transfer to my Liberapay wallet succeeds"
+msgstr "Liberapay로의 계좌 이체가 성공할 때"
+
+msgid "Hide total giving from others."
+msgstr "다른 사람들에게 받고 있는 금액을 숨깁니다."
+
+msgid "Hide total receiving from others."
+msgstr "다른 사람들에게 기부하고 있는 금액을 숨깁니다."
+
+msgid "Hide myself from search results on Liberapay."
+msgstr "Liberapay 내의 검색 엔진에서 나를 숨깁니다."
+
+msgid "Tell web search engines not to index my profile."
+msgstr "인터넷 상의 검색 엔진에게 나를 색인하지 말라고 알립니다."
+
+msgid "Prevent my profile from being listed on Liberapay."
+msgstr "내 프로필이 Liberapay에 리스트되는 것을 방지합니다."
+
+#, python-brace-format
+msgid "Symbolic ({0} per week)"
+msgstr "상징적 의미 (매주 {0})"
+
+#, python-brace-format
+msgid "Small ({0} per week)"
+msgstr "소액 (매주 {0})"
+
+#, python-brace-format
+msgid "Medium ({0} per week)"
+msgstr ""
+
+#, python-brace-format
+msgid "Large ({0} per week)"
+msgstr "고액 (매주 {0})"
+
+#, python-brace-format
+msgid "Maximum ({0} per week)"
+msgstr "최대치 (매주 {0})"
+
+#, python-brace-format
+msgid "You've consumed your quota of requests, you can try again in {0}."
+msgstr "요청 허용량을 초과했습니다. {0} 후에 다시 시도할 수 있습니다."
+
+msgid "You're making requests too fast, please try again later."
+msgstr "요청을 너무 빠르게 하고 있습니다, 잠시 후에 시도해 주세요."
+
+msgid "You need to sign in first"
+msgstr "먼저 로그인해야 합니다"
+
+msgid "You need to provide a username!"
+msgstr "사용자 이름을 입력하세요!"
+
+#, python-brace-format
+msgid "The username '{0}' is too long."
+msgstr "사용자 이름 '{0}' 이(가) 너무 깁니다."
+
+#, python-brace-format
+msgid "The username '{0}' contains invalid characters."
+msgstr "'{0}' 사용자 이름은 사용할 수 없는 글자를 포함하고 있습니다."
+
+#, python-brace-format
+msgid "The username '{0}' is restricted."
+msgstr "'{0}' 사용자 이름은 제한되어 있습니다."
+
+#, python-brace-format
+msgid "The username '{0}' is already taken."
+msgstr "누군가 '{0}' 사용자 이름을 이미 사용중입니다."
+
+#, python-brace-format
+msgid "{0} is already connected to a different Liberapay account."
+msgstr "{0} 은(는) 이미 다른 LIberapay 계정에 연동되어 있습니다."
+
+msgid "You cannot remove your primary email address."
+msgstr "주 메일 계정을 삭제할 수 없습니다."
+
+#, python-brace-format
+msgid "The email address '{0}' is not verified."
+msgstr "'{0}' 이메일 주소가 인증되지 않았습니다."
+
+msgid "You've reached the maximum number of email addresses we allow."
+msgstr "인증할 수 있는 이메일 최대치에 도달하였습니다."
+
+#, python-brace-format
+msgid "'{0}' is not a valid email address."
+msgstr "'{0}' 은(는) 유효한 이메일 주소가 아닙니다."
+
+#, python-brace-format
+msgid "The password must be at least {0} and at most {1} characters long."
+msgstr "비밀번호는 {0} 자 이상 {1}자 미만이어야 합니다."
+
+msgid "You can't donate to yourself."
+msgstr "자기 자신에게 기부할 수 없습니다."
+
+#, python-brace-format
+msgid "There is no user named {0}."
+msgstr "{0} 사용자가 존재하지 않습니다."
+
+#, python-brace-format
+msgid "'{0}' is not a valid weekly donation amount (min={1}, max={2})"
+msgstr "'{0}'은(는) 유효한 주간 기부액이 아닙니다 (최소액={1}, 최대액={2})"
+
+#, python-brace-format
+msgid "'{0}' is not a valid monthly donation amount (min={1}, max={2})"
+msgstr "'{0}' 은(는) 유효한 월간 기부액이 아닙니다 (최소액={1}, 최대액={2})"
+
+#, python-brace-format
+msgid "'{0}' is not a valid yearly donation amount (min={1}, max={2})"
+msgstr "'{0}' 은(는) 유효한 연간 기부액이 아닙니다 (최소액={1}, 최대액={2})"
+
+#, python-brace-format
+msgid "The user {0} doesn't accept donations."
+msgstr "{0} 사용자가 기부를 받지 않습니다."
+
+msgid "There isn't enough money in your wallet."
+msgstr "지갑에 충전된 돈이 부족합니다."
+
+#, python-brace-format
+msgid "You can't withdraw more than {0} at this time."
+msgstr "현재 {0} 이상의 돈을 출금할 수 없습니다."
+
+msgid "The transaction's fee would exceed its amount."
+msgstr "출금 수수료가 원금보다 큽니다."
+
+msgid "Sorry, we're running payday right now, and we're not set up to do payouts while payday is running. Please check back in a few hours."
+msgstr "지불 작업을 진행하고 있으며, 지불 작업 진행 중에는 인출을 처리할 수 없습니다. 몇 시간 후에 다시 시도해 주세요."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid number."
+msgstr "\"{0}\"은 올바른 숫자가 아닙니다."
+
+#, python-brace-format
+msgid "The \"{0}\" community already exists."
+msgstr "\"{0}\" 커뮤니티가 이미 존재합니다."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid community name."
+msgstr "\"{0}\"은 유효한 커뮤니티 이름이 아닙니다."
+
+#, python-brace-format
+msgid "Transferring the money failed, sorry. Please contact support@liberapay.com if the problem persists. Error message: {0}"
+msgstr "자금 이체가 실패하였습니다. 문제가 지속되면 support@liberapay.com에 연락해 주세요. 에러 메시지: {0}"
+
+msgid "You are not allowed to do this because your account is currently suspended."
+msgstr "계정이 현재 정지되어 있기 때문에 이 행위를 할 수 없습니다."
+
+#, python-brace-format
+msgid "There doesn't seem to be a user named {0} on {1}."
+msgstr "{1} 에 {0} 이름을 가진 사용자가 존재하지 않습니다."
+
+msgid "Bad username or password."
+msgstr "잘못된 계정명 또는 비밀번호."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid email address."
+msgstr "\"{0}\"은(는) 유효한 이메일 주소가 아닙니다."
+
+#, python-brace-format
+msgid "We didn't find any account whose primary email address is {0}."
+msgstr "이메일 계정이 {0} 인 계정을 찾을 수 없었습니다."
+
+msgid "This login link is expired or invalid."
+msgstr "로그인 링크는 만료되었거나 유효하지 않습니다."
+
+msgid "You are not authorized to access this page."
+msgstr "이 페이지에 접근할 권한이 없습니다."
+
+msgid "Forbidden"
+msgstr "금지됨"
+
+msgid "Not Found"
+msgstr "찾을 수 없음"
+
+msgid "Too Many Requests"
+msgstr "너무 많은 요청"
+
+msgid "Internal Server Error"
+msgstr "서버 내부 오류"
+
+msgid "Upstream Error"
+msgstr "상부 에러"
+
+msgid "This account has been closed."
+msgstr "이 계정은 닫혀 있습니다."
+
+msgid "Are you the account owner?"
+msgstr "계정의 소유주입니까?"
+
+msgid "Log in to reopen your account."
+msgstr "로그인하여 계정을 복구하세요."
+
+msgid "Explore"
+msgstr "둘러보기"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "About"
+msgstr "정보"
+
+msgid "Contact Us"
+msgstr "연락처"
+
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "Legal"
+msgstr "법률"
+
+msgid "Find great people to donate to"
+msgstr "기부할 좋은 사람들을 찾아보세요"
+
+msgid "Whose work do you appreciate? See if they're on Liberapay"
+msgstr "감사하고 싶은 사람이 있나요? Liberapay에 있는지 확인하세요"
+
+msgid "Communities"
+msgstr "커뮤니티"
+
+#, python-brace-format
+msgid "with {n} other"
+msgid_plural "with {n} others"
+msgstr[0] "{n}명의 다른 참여자와 함께"
+
+msgid "Leave"
+msgstr "탈퇴하기"
+
+msgid "Explore communities"
+msgstr "커뮤니티 둘러보기"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Confirm"
+msgstr "확인"
+
+msgid "Accounts Elsewhere"
+msgstr "다른 곳의 계정"
+
+msgid "Name of the team"
+msgstr "팀의 이름"
+
+msgid "Email of the team (optional)"
+msgstr "팀의 이메일 (선택)"
+
+msgid "Create"
+msgstr "만들기"
+
+msgid "Disconnect"
+msgstr "끊기"
+
+msgid "We need to know who you are because of financial regulations."
+msgstr "금융 제재 때문에 당신의 신원에 대한 정보가 필요합니다."
+
+msgid "Organization Type"
+msgstr "조직의 종류"
+
+msgid "Organization Name"
+msgstr "조직 이름"
+
+msgid "The following fields are about the organization's legal representative (you, probably)."
+msgstr "다음 항목은 조직의 법적 대표자에 대한 정보입니다 (아마 당신이겠죠)."
+
+msgid "Given Name"
+msgstr "이름"
+
+msgid "Family Name"
+msgstr "성"
+
+msgid "Country (residence)"
+msgstr "국가 (거주 국가)"
+
+msgid "Country (nationality)"
+msgstr "국가 (국적)"
+
+msgid "Date of Birth"
+msgstr "생년월일"
+
+msgid "YYYY-MM-DD"
+msgstr "YYYY-MM-DD"
+
+#, python-brace-format
+msgid "I agree to {0}MangoPay's Terms of Service{1}"
+msgstr "{0}MangoPay 이용약관에 동의합니다.{1}"
+
+msgid "username"
+msgstr "사용자 이름"
+
+msgid "Go"
+msgstr "확인"
+
+msgid "We've sent you a single-use login link. Check your inbox, open the provided link in a new tab, then come back to this page and click on the button below to carry on with what you wanted to do."
+msgstr "일회용 로그인 링크를 보냈습니다. 받은 편지함을 확인하시고, 제공된 링크를 새 탭에서 누른 다음 이 페이지로 돌아와 아래 링크를 눌러 하시던 일을 계속하세요."
+
+msgid "Carry on"
+msgstr "계속하기"
+
+#, python-brace-format
+msgid "You're still not logged in as {0}."
+msgstr "아직도 {0} 사용자로 로그인되어 있지 않습니다."
+
+msgid "Try again"
+msgstr "다시 시도하기"
+
+msgid "Email address"
+msgstr "이메일 주소"
+
+msgid "Password (optional)"
+msgstr "비밀번호 (선택)"
+
+msgid "Leave the previous field empty if your account doesn't have a password, or if you've lost it. We'll send you a login link via email."
+msgstr "계정에 비밀번호가 없거나 비밀번호를 잃어버린 경우 비밀번호 칸을 빈칸으로 두세요. 로그인 링크는 이메일로 보내 드립니다."
+
+msgid "You need to log in"
+msgstr "로그인이 필요합니다"
+
+msgid "Members"
+msgstr "회원"
+
+msgid "View income shares"
+msgstr "수입 분배 비율 보기"
+
+msgid "Introduction"
+msgstr "소개"
+
+msgid "Money"
+msgstr "돈"
+
+msgid "Teams"
+msgstr "팀"
+
+msgid "Stats"
+msgstr "통계"
+
+msgid "Feeds"
+msgstr "피드"
+
+msgid "Contact"
+msgstr "연락처"
+
+msgid "Security"
+msgstr "보안"
+
+msgid "Overview"
+msgstr "개요"
+
+msgid "Pledges"
+msgstr "공약"
+
+msgid "Switch to another language"
+msgstr "다른 언어로 변경"
+
+#, python-brace-format
+msgid "{0} ({1} complete)"
+msgstr "{0} ({1} 완료)"
+
+msgid "Help us translate Liberapay"
+msgstr "Liberapay 번역을 도와주세요"
+
+msgid "Create a new…"
+msgstr "새…"
+
+msgid "Community"
+msgstr "커뮤니티 만들기"
+
+msgid "Team"
+msgstr "팀 만들기"
+
+msgid "Profile"
+msgstr "프로필 만들기"
+
+msgid "Giving"
+msgstr "기부"
+
+msgid "Receiving"
+msgstr "수익"
+
+msgid "Wallet"
+msgstr "지갑"
+
+msgid "Add money"
+msgstr "입금하기"
+
+msgid "Withdraw money"
+msgstr "인출"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Emails"
+msgstr "이메일"
+
+msgid "Widgets"
+msgstr "위젯"
+
+msgid "Notifications"
+msgstr "알림"
+
+msgid "Previous"
+msgstr "이전"
+
+msgid "Next"
+msgstr "다음"
+
+msgid "First"
+msgstr "처음"
+
+msgid "Last"
+msgstr "끝"
+
+msgid "Setting a password allows you to log in directly, instead of waiting for a single-use link sent via email. Keep in mind that Liberapay is a financial service, use a strong password!"
+msgstr "비밀번호를 설정하면 일회용 로그인 링크를 메일로 받을 필요 없이 로그인할 수 있습니다. Liberapay는 금융 서비스이므로 강한 비밀번호를 사용하는 것을 잊지 마세요!"
+
+msgid "Current password"
+msgstr "현재 비밀번호"
+
+msgid "New password"
+msgstr "새 비밀번호"
+
+msgid "People who contribute to the commons need you to support their work. Building free software, spreading free knowledge, these things take time and cost money, not only to do the initial work, but also to maintain it over time."
+msgstr "공공의 이익을 위해 기여하는 사람들은 지원이 필요합니다. 자유 소프트웨어 제작, 자유로운 지식의 공유와 같은 일들은 시간을 소모하며, 초기 작업 외에도 유지보수에 자금을 필요로 합니다."
+
+msgid "Liberapay's recurrent donations system is designed to provide a stable crowdfunded basic income to creators, enabling them to keep doing great work that benefits everyone. Ready to contribute? Then let's get started:"
+msgstr "Liberapay의 반복적인 기부 시스템은 제작자에게 안정적인 크라우드펀딩을 허용하여 모두에게 이익을 주는 좋은 일을 계속할 수 있도록 돕습니다. 준비되었나요? 시작해 봅시다:"
+
+msgid "Save changes"
+msgstr "바뀐 내용 저장"
+
+msgid "Modify your avatar"
+msgstr "아바타 변경하기"
+
+#, python-brace-format
+msgid "Joined {0} ago."
+msgstr "{0} 전에 가입함."
+
+#, python-brace-format
+msgid "Closed {0} ago."
+msgstr "{0} 전에 닫힘."
+
+#, python-brace-format
+msgid "{0} doesn't publish how much they give and receive."
+msgstr "{0} 님은 자신의 기부 내역을 공개하지 않습니다."
+
+#, fuzzy, python-brace-format
+msgid "{0} receives {1} and gives {2} per week."
+msgstr "{0} 님은 {1} 을(를) 받고 {2} (을)를 받습니다."
+
+#, python-brace-format
+msgid "{0} receives {1} per week."
+msgstr "{0} 님은 매주 {1} 만큼을 받습니다."
+
+#, python-brace-format
+msgid "{0}'s goal is to receive {1} per week."
+msgstr "{0} 님의 목표는 매주 {1} 만큼을 받는 것입니다."
+
+msgid "Be the first to contribute!"
+msgstr "첫 기여자가 되어 보세요!"
+
+#, python-brace-format
+msgid "{0} gives {1} per week."
+msgstr "{0} 님은 매주 {1} 만큼을 기부합니다."
+
+#, python-brace-format
+msgid "Modify your donation ({0})"
+msgstr "기부액 수정하기 ({0})"
+
+msgid "Donate"
+msgstr "기부하기"
+
+msgid "This user doesn't accept donations."
+msgstr "이 사용자는 기부를 받지 않습니다."
+
+#, python-brace-format
+msgid "Income: {0}/week"
+msgstr "수입: {0}/주"
+
+#, python-brace-format
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} 회원"
+
+#, python-brace-format
+msgid "Goal: {0}"
+msgstr "목표: {0}"
+
+msgid "Mission accomplished!"
+msgstr "목표 달성!"
+
+msgid "Share:"
+msgstr "지분:"
+
+msgid "Search Liberapay"
+msgstr "Liberapay 검색"
+
+msgid "Identity"
+msgstr "신분"
+
+msgid "You need an account for this. Please fill one of the forms below."
+msgstr "이 행위를 하려면 계정이 필요합니다. 아래의 양식을 채워 주세요."
+
+msgid "Create an account"
+msgstr "새 계정 만들기"
+
+msgid "Use an existing account"
+msgstr "존재하는 계정 사용"
+
+msgid "Sign in"
+msgstr "로그인"
+
+msgid "Sign out"
+msgstr "로그아웃"
+
+msgid "Please input your email address:"
+msgstr "이메일 계정을 입력해 주세요:"
+
+msgid "Email"
+msgstr "이메일"
+
+msgid "Are you acting as the representative of an organization?"
+msgstr "조직의 대표자로서 행동하십니까?"
+
+msgid "No, I want to create a personal account."
+msgstr "아뇨, 개인용 계정을 만들고 싶습니다."
+
+msgid "Yes, I represent a business or nonprofit."
+msgstr "예, 사업체나 비영리기구를 대표합니다."
+
+#, fuzzy, python-brace-format
+msgid "If you want to create an account for a collective that doesn't have a legal entity, create a personal account first, then {0}create a team{1}."
+msgstr "법인격을 가지지 않은 모임의 계정을 만들 계획이라면, 개인 계정을 만든 후 {0}팀을 만드세요{1}."
+
+#, python-brace-format
+msgid "By creating a Liberapay account you accept our {0}Terms of Service{1}."
+msgstr "Liberapay 계정을 생성함으로써 {0}이용 약관{1}에 동의하는 것입니다."
+
+msgid "Enter a username"
+msgstr "계정 이름을 입력하세요"
+
+msgid "Invite"
+msgstr "초대"
+
+msgid "Explore teams"
+msgstr "팀 둘러보기"
+
+msgid "About teams"
+msgstr "팀 소개"
+
+#, python-brace-format
+msgid "Your nominal take from the {0} team is limited to {1} this week. {2}Why?{3}"
+msgstr "{0} 팀에서 이번주에 얻을 수 있는 금액은 {1} 까지입니다. {2}왜죠? {3}"
+
+msgid "Last Payday"
+msgstr "최근의 지불일"
+
+msgid "Next Payday"
+msgstr "다음 지불일"
+
+msgid "Member"
+msgstr "참여자"
+
+msgid "Nominal Take"
+msgstr "최대 지분"
+
+msgid "Actual Take"
+msgstr "실제 지분"
+
+msgid "Unclaimed income stays in the wallets of donors, it does not accrue in the team account. As teams are not legal entities, we cannot hold money in their names."
+msgstr "가져가지 않은 지분은 기부자가 그대로 가지고 있게 되며, 팀 계정에 상속되지 않습니다. 팀은 법인이 아니기 때문에, 팀 명의로 자금을 수수할 수 없습니다."
+
+msgid "Leftover"
+msgstr "잔액"
+
+msgid "Your donation"
+msgstr "내 기부"
+
+msgid "Not sure how much to donate? Here are some standard amounts:"
+msgstr "얼마나 기부할지 모르시겠나요? 표준적인 금액입니다:"
+
+msgid "per week"
+msgstr "매주"
+
+msgid "per month"
+msgstr "매달"
+
+msgid "per year"
+msgstr "매년"
+
+msgid "Pledge"
+msgstr "공약"
+
+msgid "Modify"
+msgstr "수정하기"
+
+#, python-brace-format
+msgid "We were unable to get an avatar for you from {0}."
+msgstr "{0}에서 아바타를 가져올 수 없었습니다."
+
+#, python-brace-format
+msgid "Your new avatar URL is: {0}"
+msgstr "새 아바타 URL은 {0} 입니다"
+
+#, python-brace-format
+msgid "Donate to {0}"
+msgstr "{0} 에(게) 기부"
+
+msgid "This account is temporarily suspended, donations to it will not be processed."
+msgstr "이 계정은 일시적으로 정지되었으며, 기부금은 처리되지 않습니다."
+
+msgid "Who exactly will I be donating to?"
+msgstr "내가 누구에게 기부하게 됩니까?"
+
+#, python-brace-format
+msgid "View {0}'s profile"
+msgstr "{0} 님의 프로필 보기"
+
+#, python-brace-format
+msgid "We have confirmed through an automated verification process that {0} has control of the following accounts on other platforms:"
+msgstr "자동적인 계정 인증 절차를 통해 {0} 님이 다음 플랫폼의 계정들을 소유함을 확인하였습니다:"
+
+msgid "What is this site?"
+msgstr ""
+
+msgid "You don't have a profile statement in this language yet."
+msgstr ""
+
+msgid "You haven't saved your changes, are you sure you want to discard them?"
+msgstr "바뀐 내용을 저장하지 않았습니다. 바뀐 내용을 버릴까요?"
+
+msgid "I'm grateful for gifts, but don't have a specific funding goal."
+msgstr "기부는 감사합니다만, 구체적인 모금 목표는 딱히 없습니다."
+
+msgid "I'm here as a patron."
+msgstr "저는 후원자입니다."
+
+msgid "I'm here as a patron, and politely decline to receive gifts."
+msgstr "저는 후원자이며, 죄송합니다만 기부는 받지 않겠습니다."
+
+#, python-brace-format
+msgid "My goal is to receive {0}"
+msgstr ""
+
+msgid "We're grateful for gifts, but don't have a specific funding goal."
+msgstr "기부는 감사합니다만, 구체적인 모금 목표는 딱히 없습니다."
+
+msgid "We're here as a patron."
+msgstr "저희는 후원자입니다."
+
+msgid "We're here as a patron, and politely decline to receive gifts."
+msgstr "저희는 후원자이며, 죄송합니다만 기부는 받지 않겠습니다."
+
+#, python-brace-format
+msgid "Our goal is to receive {0}"
+msgstr "저희의 기부 목표액은 {0} 입니다"
+
+msgid "View"
+msgstr "보기"
+
+msgid "Username"
+msgstr "사용자 이름"
+
+msgid "Setting a username makes the URL of your profile nicer."
+msgstr ""
+
+msgid "Have you linked to your Liberapay profile from other websites? Be sure to update those links!"
+msgstr "혹시 다른 사이트에서 Liberapay 프로필 페이지를 링크하신 적이 있으신가요? 그 링크를 업데이트해주세요!"
+
+msgid "Goal"
+msgstr ""
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Statement"
+msgstr "성명 (statement)"
+
+msgid "This is a preview."
+msgstr "미리보기 중입니다."
+
+msgid "Edit"
+msgstr "고치기"
+
+msgid "Tell us how you're making the world better."
+msgstr "어떻게 세상을 더 낫게 만들고 있는지 알려주세요."
+
+msgid "Liberapay allows you to have profile statements in multiple languages. Use the selector below to switch between them."
+msgstr "Liberapay는 여러 언어로 사용자 문구를 사용할 수 있도록 허용합니다. 아래의 언어 선택기로 언어를 변환하세요."
+
+#, python-brace-format
+msgid "Current language: {0}"
+msgstr "현재 언어: {0}"
+
+msgid "Markdown supported."
+msgstr "마크다운 지원됨."
+
+msgid "What is markdown?"
+msgstr "마크다운이 뭐죠?"
+
+msgid "Preview"
+msgstr "미리 보기"
+
+msgid "Switch to another language:"
+msgstr "다른 언어로 전환하기:"
+
+msgid "Switch"
+msgstr "전환"
+
+msgid "Avatar"
+msgstr "아바타"
+
+msgid "Modify your Libravatar"
+msgstr "Libravata 바꾸기"
+
+msgid "What is Libravatar?"
+msgstr "Libravata가 뭐죠?"
+
+msgid "Avatar source"
+msgstr "아바타 출처"
+
+msgid "Avatar email (for Libravatar only)"
+msgstr "아바타 이메일 (Libravata용)"
+
+msgid "Privacy"
+msgstr "개인 정보"
+
+msgid "Email settings"
+msgstr ""
+
+msgid "Email Addresses (Private)"
+msgstr ""
+
+msgid "Primary"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Unverified"
+msgstr ""
+
+msgid "Resend email"
+msgstr ""
+
+msgid "Verified"
+msgstr ""
+
+msgid "Set as primary"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Send me notifications via email:"
+msgstr ""
+
+msgid "You have already added and verified this address."
+msgstr ""
+
+#, python-brace-format
+msgid "A verification email has been sent to {0}."
+msgstr ""
+
+msgid "Please Sign In"
+msgstr ""
+
+msgid "Sign in to finish connecting your email."
+msgstr ""
+
+msgid "Wrong Account"
+msgstr ""
+
+msgid "You're signed into the wrong Liberapay account to complete this email verification."
+msgstr ""
+
+msgid "Success!"
+msgstr ""
+
+#, python-brace-format
+msgid "Your email address {0} is now connected to your Liberapay account."
+msgstr ""
+
+msgid "Address Taken"
+msgstr ""
+
+#, python-brace-format
+msgid "The email address {0} is already connected to a different Liberapay account."
+msgstr ""
+
+msgid "Already Verified"
+msgstr ""
+
+#, python-brace-format
+msgid "Your email address {0} is already connected to your Liberapay account."
+msgstr ""
+
+msgid "Expired"
+msgstr ""
+
+#, python-brace-format
+msgid "The verification code for {0} has expired."
+msgstr ""
+
+msgid "Failure"
+msgstr "실패"
+
+#, python-brace-format
+msgid "The verification code for {0} is bad."
+msgstr ""
+
+msgid "Missing Info"
+msgstr ""
+
+msgid "Please check that the link you clicked on or copy-pasted hasn't been truncated or altered in any way."
+msgstr ""
+
+msgid "View your email addresses"
+msgstr ""
+
+msgid "Password"
+msgstr "비밀번호"
+
+msgid "Events"
+msgstr ""
+
+#, python-brace-format
+msgid "You have {0} in your liberapay wallet."
+msgstr ""
+
+#, python-brace-format
+msgid "Your donations are only funded for another week."
+msgid_plural "Your donations are funded for another {n} weeks."
+msgstr[0] ""
+
+msgid "You need to transfer money to your wallet to fund your donations."
+msgstr ""
+
+#, python-brace-format
+msgid "You give {0} per week."
+msgstr ""
+
+msgid "Liberapay needs your support"
+msgstr ""
+
+#, python-brace-format
+msgid "Liberapay does not take a cut of payments and is only funded by the donations to {0}its own account{1}, please consider chipping in:"
+msgstr ""
+
+msgid "Building Liberapay is a lot of work, and there still is much to do, but our developers, translators, and other contributors are severely underpaid, and it's slowing down our progress."
+msgstr ""
+
+msgid "Donations"
+msgstr ""
+
+msgid "Recipient"
+msgstr ""
+
+msgid "Amount"
+msgstr ""
+
+msgid "Created"
+msgstr ""
+
+msgid "Modified"
+msgstr ""
+
+msgid "Active?"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} per week ~ {1} per month ~ {2} per year"
+msgstr ""
+
+msgid "No: the donee hasn't filled the identity form"
+msgstr ""
+
+msgid "No: the donee's account is temporarily suspended"
+msgstr ""
+
+msgid "No: insufficient funds"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "Recently Cancelled"
+msgstr ""
+
+msgid "within the last 30 days"
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid ""
+"Warning: Doing this will remove all the tips you are currently receiving.\n"
+"\n"
+"That cannot be undone!"
+msgstr ""
+"경고: 이 행위는 현재 받고 있는 팁을 모두 중단시킵니다.\n"
+"\n"
+"되돌릴 수 없습니다!"
+
+msgid "Invalid date of birth."
+msgstr "유효하지 않은 생년월일."
+
+msgid "You haven't filled all the required fields."
+msgstr "필수 항목을 모두 채우지 않았습니다."
+
+msgid "You have to agree to MangoPay's Terms of Service."
+msgstr "MangoPay의 이용 약관에 동의해야 합니다."
+
+msgid "Income Shares"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} receives {1} per week"
+msgstr ""
+
+msgid "← Go back"
+msgstr ""
+
+msgid "You can't receive money until you've filled the identity form in your account settings."
+msgstr ""
+
+#, python-brace-format
+msgid "You are not a member of the {0} team."
+msgstr ""
+
+#, python-brace-format
+msgid "Your take is now {0} (you can't go higher this week)."
+msgstr ""
+
+#, python-brace-format
+msgid "Your take is now {0}."
+msgstr ""
+
+msgid "Income history"
+msgstr "수익 기록"
+
+msgid "JavaScript is required"
+msgstr "자바스크립트를 활성화해야 합니다"
+
+msgid "No data to show."
+msgstr "보여줄 데이터가 없습니다."
+
+msgid "View income history"
+msgstr "수익 기록 보기"
+
+msgid "Euros Received Per Week"
+msgstr ""
+
+msgid "weeks"
+msgstr "주"
+
+msgid "Number of Patrons Per Week"
+msgstr "주간 후원자 수"
+
+msgid "You are not invited to join this team."
+msgstr ""
+
+msgid "You have already accepted this invitation."
+msgstr ""
+
+msgid "You have already refused this invitation."
+msgstr ""
+
+msgid "You are not a member of this team."
+msgstr ""
+
+msgid "User not found."
+msgstr ""
+
+msgid "A team can't join a team"
+msgstr ""
+
+msgid "You can't invite an inactive user to join a team."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} has already been invited to join this team {1} ago."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} has already refused to join this team {1} ago."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} has been invited to the team."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} is already a member of this team."
+msgstr ""
+
+msgid "Are you sure you want to leave this team?"
+msgstr ""
+
+msgid "You are now a member of the team."
+msgstr ""
+
+msgid "Mark all notifications as read"
+msgstr "모든 알림을 읽은 것으로 표시"
+
+msgid "No notifications to show."
+msgstr "확인할 알림이 없습니다."
+
+msgid "Bank Wire"
+msgstr ""
+
+msgid "Credit Card"
+msgstr ""
+
+msgid "Receipt"
+msgstr "영수증"
+
+#, python-brace-format
+msgid "Payment method: {0}"
+msgstr ""
+
+msgid "Amount:"
+msgstr ""
+
+msgid "Fee:"
+msgstr ""
+
+msgid "Total:"
+msgstr ""
+
+#, python-brace-format
+msgid "Transaction ID: {0}"
+msgstr ""
+
+msgid "You are not a member of any team."
+msgstr ""
+
+msgid "Tips Received, by Number of Tips"
+msgstr ""
+
+msgid "Tips Received, by Amount"
+msgstr ""
+
+msgid "It seems you're trying to delete something that doesn't exist."
+msgstr "존재하지 않는 걸 지우려고 하는 것 같군요."
+
+msgid "You still have money in this Liberapay account, please choose a disbursement method below or contact support."
+msgstr ""
+
+msgid "Close Account"
+msgstr "계정 삭제"
+
+msgid "Try Again Later"
+msgstr ""
+
+msgid "Sorry, we're running payday right now, and we're not set up to close accounts while payday is running. Please check back in a few hours."
+msgstr ""
+
+#, python-brace-format
+msgid "You have {0} in your wallet. What should we do with it?"
+msgstr ""
+
+msgid "Withdraw it"
+msgstr ""
+
+#, python-brace-format
+msgid "Give it to the {0}people I donate to{1}"
+msgstr ""
+
+msgid "If neither option works for you, please contact support@liberapay.com."
+msgstr ""
+
+msgid "You have a pending transfer to your bank account. If it fails, the money will reappear in your wallet and your account will be automatically reopened."
+msgstr ""
+
+msgid "Personal Information"
+msgstr ""
+
+msgid "We immediately clear out most of the information in your profile."
+msgstr ""
+
+msgid "Things we clear immediately include your profile statements, any funding goal, the donations you're receiving, and those you're giving. You'll also be removed from any communities and teams you were a part of."
+msgstr ""
+
+#, python-brace-format
+msgid "We specifically {0}don't{1} delete your past giving and receiving history on the site, because that information also belongs equally to other users (the ones you gave to and received from)."
+msgstr ""
+
+msgid "Username, email and password"
+msgstr ""
+
+msgid "We may give your username to someone else if they ask for it, but not for at least a year after you close your account (unless we determine that you've been infringing a trademark)."
+msgstr ""
+
+msgid "We don't erase your email address and password immediately, so for a while you'll be able to reopen your account by simply logging in, until your account is definitively archived."
+msgstr ""
+
+msgid "Ready?"
+msgstr ""
+
+msgid "Yes, close my Liberapay account"
+msgstr ""
+
+msgid "Incorrect password"
+msgstr "잘못된 비밀번호"
+
+msgid "Your password has been changed."
+msgstr "비밀번호가 변경되었습니다."
+
+msgid "Your privacy settings have been changed."
+msgstr "프라이버시 설정이 변경되었습니다."
+
+msgid "Account"
+msgstr "계정"
+
+msgid "Account type"
+msgstr "계정 종류"
+
+msgid "Close"
+msgstr "탈퇴"
+
+#, python-brace-format
+msgid "You are now donating {0} per week to {1}. Thank you!"
+msgstr "매주 {0} 만큼을 {1} 에게 기부하고 있습니다. 감사합니다!"
+
+#, python-brace-format
+msgid "You are now donating {0} per month to {1}. Thank you!"
+msgstr "매월 {0} 만큼을 {1} 에게 기부하고 있습니다. 감사합니다!"
+
+#, python-brace-format
+msgid "You are now donating {0} per year to {1}. Thank you!"
+msgstr "매년 {0} 만큼을 {1} 에게 기부하고 있습니다. 감사합니다!"
+
+#, python-brace-format
+msgid "Your donation to {0} has been stopped."
+msgstr "{0} 에게 하던 기부가 중단되었습니다."
+
+msgid "Export History"
+msgstr "역사 내보내기"
+
+msgid "preparing"
+msgstr "진행 전"
+
+msgid "pending"
+msgstr "진행 중"
+
+msgid "failed"
+msgstr "실패"
+
+msgid "succeeded"
+msgstr "성공"
+
+#, python-brace-format
+msgid "Your balance is {0}."
+msgstr "현재 잔액은 {0} 입니다."
+
+#, python-brace-format
+msgid "Their balance is {0}."
+msgstr "잔액은 {0}입니다."
+
+msgid "Account Statement"
+msgstr ""
+
+#, python-brace-format
+msgid "Total given: {0}"
+msgstr ""
+
+msgid "Export as CSV"
+msgstr "CSV로 내보내기"
+
+#, python-brace-format
+msgid "Total received: {0}"
+msgstr "총 받은 금액: {0}"
+
+#, python-brace-format
+msgid "Weekly Payday #{0}"
+msgstr ""
+
+msgid "Outside"
+msgstr ""
+
+msgid "Inside Liberapay"
+msgstr ""
+
+msgid "Bank"
+msgstr "은행"
+
+msgid "Fees"
+msgstr "수수료"
+
+msgid "Credits"
+msgstr ""
+
+msgid "Debits"
+msgstr ""
+
+msgid "Balance"
+msgstr "잔액"
+
+msgid "Status"
+msgstr "상태"
+
+msgid "Notes"
+msgstr "비고"
+
+msgid "refund"
+msgstr "환불"
+
+#, python-brace-format
+msgid "refund of failed withdrawal (error message: {0})"
+msgstr "실패한 인출에 대한 환불 (에러 메시지: {0})"
+
+#, python-brace-format
+msgid "anonymous donation for your role in the {0} team"
+msgstr "{0} 팀에서의 역할에 따른 익명 기여"
+
+msgid "donation refund"
+msgstr "기여 환불"
+
+msgid "anonymous donation"
+msgstr "익명 기여"
+
+#, python-brace-format
+msgid "final gift to {0}"
+msgstr "{0}에게 보내는 마지막 선물"
+
+#, python-brace-format
+msgid "donation to {0} for their role in the {1} team"
+msgstr "{1} 에서의 역할에 대해 {0} 에게 보내는 기여"
+
+msgid "refund of anonymous donation"
+msgstr "익명 기여의 환불"
+
+#, python-brace-format
+msgid "donation to {0}"
+msgstr "{0} 에게 보내는 기부"
+
+msgid "No transactions to show."
+msgstr "보여줄 거래가 없습니다."
+
+msgid "You haven't set up any donations yet, once you do you'll be prompted to add money to your account."
+msgstr "기여를 설정하지 않았습니다. 기여를 설정하게 되면 계좌에 자금을 추가하기 위한 옵션이 추가됩니다."
+
+msgid "Your donations are funded by your income."
+msgstr "수입에 의해 지출이 충당됩니다."
+
+msgid "Please choose a payment method:"
+msgstr "결제 방식을 선택해 주세요:"
+
+msgid "Easy and instantaneous"
+msgstr "쉽고 즉각적입니다"
+
+#, python-brace-format
+msgid "Fees: {0}% + {1}"
+msgstr "수수료: {0}% + {1}"
+
+msgid "To a Euro account"
+msgstr ""
+
+msgid "Cheaper but cumbersome"
+msgstr ""
+
+#, python-brace-format
+msgid "Fee: {0}%"
+msgstr "수수료: {0}%"
+
+#, python-brace-format
+msgid "The fees are those of our payment processors, Liberapay is only funded by the donations to {0}its own account{1}."
+msgstr "수수료는 결제 대행업체에 의해 부과되며, Liberapay는 {0}Liberapay의 계좌에{1} 기부된 기부액에 의해서만 운영됩니다."
+
+msgid "Go back"
+msgstr "뒤로 가기"
+
+msgid "An unknown error occurred."
+msgstr "알 수 없는 오류가 발생했습니다."
+
+msgid "The email has been sent."
+msgstr "이메일이 발송되었습니다."
+
+msgid "Why are you trying to put more money into your wallet? Please contact support@liberapay.com if you have a legitimate reason."
+msgstr "무슨 이유로 지갑에 더 많은 돈을 넣고 계십니까? 합리적인 이유가 있다면 support@liberapay.com에 연락해 주십시오."
+
+#, python-brace-format
+msgid "The attempt to prepare a bank wire transfer of {0} has failed. Error message: {1}"
+msgstr "{0} 을(를) 은행으로 계좌 이체하려는 시도가 실패했습니다. 에러 메시지: {1}"
+
+#, python-brace-format
+msgid "We are ready to receive the funds. Please send exactly {0} to the following account using the reference code below so we'll know the money came from you:"
+msgstr "자금을 이체받을 준비가 되었습니다. 정확히 {0} 만큼을 아래의 계좌로 이체해 주세요. 아래의 확인 코드를 입력하셔야 입금한 사람이 당신인지 알 수 있습니다:"
+
+msgid "IBAN (International Bank Account Number)"
+msgstr "IBAN (국제 은행 계좌 번호)"
+
+msgid "BIC (Bank Identifier Code)"
+msgstr "BIC (은행 식별 코드)"
+
+msgid "Wire Reference Code"
+msgstr "계좌 확인 코드"
+
+msgid "Bank Account Owner Name"
+msgstr "은행 계좌 소유주"
+
+msgid "Bank Account Owner Address"
+msgstr "은행 계좌 소유자 주소"
+
+msgid "Email me this information"
+msgstr ""
+
+msgid "We will send you an email once we know whether your payment has succeeded or failed."
+msgstr ""
+
+msgid "You have disabled some or all email notifications about bank wires."
+msgstr ""
+
+msgid "Change your email settings"
+msgstr "이메일 설정 변경하기"
+
+msgid "Request in progress, please wait…"
+msgstr ""
+
+#, python-brace-format
+msgid "Adding money to Liberapay via bank wire incurs a fee of {0}% from our payment processor."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} ({2}% fee included)"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} have been taken from your credit card, {1} went to your liberapay wallet, {2} were paid in transaction fees."
+msgstr ""
+
+#, python-brace-format
+msgid "The attempt to take {0} from your credit card has failed. Error message: {1}"
+msgstr ""
+
+msgid "View Receipt"
+msgstr ""
+
+#, python-brace-format
+msgid "Adding money to Liberapay via credit/debit card incurs a fee of {0}% + {1}."
+msgstr ""
+
+msgid "Credit card"
+msgstr ""
+
+msgid "The request failed. Please make sure your browser is up-to-date, and disable any extension that blocks requests (e.g. NoScript), then try again."
+msgstr ""
+
+msgid "Credit Card Number"
+msgstr "신용 카드 번호"
+
+msgid "This card number is invalid."
+msgstr ""
+
+msgid "MM/YY"
+msgstr ""
+
+msgid "Expiration Date"
+msgstr ""
+
+msgid "This expiration date is invalid."
+msgstr ""
+
+msgid "CVV"
+msgstr "CVV"
+
+msgid "Verification code (3 digits located on the back of the card)"
+msgstr ""
+
+msgid "This verification code is invalid."
+msgstr ""
+
+msgid "Remember the card number for next time"
+msgstr ""
+
+msgid "The amount cannot be zero."
+msgstr ""
+
+#, python-brace-format
+msgid "The transaction fee would be high: {0}% ({1}/{2}). Proceed anyway?"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} have been taken from your liberapay wallet. If the transfer is successful {1} will land in your bank account and {2} will be paid in fees."
+msgstr ""
+
+#, python-brace-format
+msgid "The attempt to send {0} to your bank account has failed. Error message: {1}"
+msgstr ""
+
+msgid "Unfortunately you cannot withdraw that money yet, it is still in quarantine."
+msgstr ""
+
+#, python-brace-format
+msgid "Out of that, {0} is available for withdrawal, the rest is still in quarantine."
+msgstr ""
+
+#, python-brace-format
+msgid "We quarantine money for {0} to protect ourselves from credit card fraud, sorry for the inconvenience."
+msgstr ""
+
+#, python-brace-format
+msgid "Withdrawing money to a SEPA bank account is free, transfers to other countries cost {0} per transfer. Additional fee from your bank may apply."
+msgstr ""
+
+#, python-brace-format
+msgid "You should keep at least {0} in your wallet to fund your donations this week."
+msgstr ""
+
+msgid "Bank account"
+msgstr ""
+
+msgid "IBAN"
+msgstr ""
+
+msgid "Routing Number"
+msgstr "은행 고유 식별 번호"
+
+msgid "Account Number"
+msgstr ""
+
+msgid "Bank Account Type"
+msgstr ""
+
+msgid "Bank Name"
+msgstr ""
+
+msgid "Institution Number"
+msgstr ""
+
+msgid "Branch Code"
+msgstr ""
+
+msgid "Sort Code"
+msgstr ""
+
+msgid "Country"
+msgstr "국가"
+
+msgid "International"
+msgstr ""
+
+msgid "USA"
+msgstr ""
+
+msgid "Canada"
+msgstr ""
+
+msgid "UK"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "This IBAN is invalid."
+msgstr ""
+
+msgid "checking"
+msgstr ""
+
+msgid "savings"
+msgstr ""
+
+msgid "only letters (a-z) and digits (0-9) are allowed"
+msgstr ""
+
+msgid "This account number is invalid."
+msgstr ""
+
+msgid "The following fields are about the legal owner of the bank account."
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Address (second line)"
+msgstr ""
+
+msgid "City"
+msgstr "시/구/군"
+
+msgid "Region"
+msgstr ""
+
+msgid "Postal Code"
+msgstr ""
+
+msgid "Alphanumeric (with no spaces)"
+msgstr ""
+
+#, python-brace-format
+msgid "I donate {0}{1}{2}"
+msgstr ""
+
+#, python-brace-format
+msgid "I receive {0}{1}{2}"
+msgstr ""
+
+#, python-brace-format
+msgid "We donate {0}{1}{2}"
+msgstr ""
+
+#, python-brace-format
+msgid "We receive {0}{1}{2}"
+msgstr ""
+
+msgid "Donation Button"
+msgstr ""
+
+msgid "Use this code to add a donation button on your website:"
+msgstr ""
+
+msgid "Here's what it looks like:"
+msgstr "아래처럼 보이게 됩니다:"
+
+msgid "And here's what it looks like with JavaScript turned off:"
+msgstr ""
+
+msgid "Giving & Receiving Widgets"
+msgstr ""
+
+msgid "Use this code to add a Liberapay \"receiving\" widget on your website:"
+msgstr "여러분의 웹사이트에 Liberapay \"모금 중\" 위젯을 붙이고 싶다면 아래 코드를 쓰면 됩니다:"
+
+msgid "Or, if you'd like to include a \"giving\" widget, you can use this:"
+msgstr ""
+
+msgid "To contact us privately:"
+msgstr ""
+
+msgid "Send us an email"
+msgstr ""
+
+msgid "We are currently able to answer in English and French."
+msgstr ""
+
+msgid "We currently don't have a phone number."
+msgstr ""
+
+msgid "To report a problem or make a suggestion in English:"
+msgstr ""
+
+msgid "Open an issue on GitHub"
+msgstr ""
+
+msgid "Other communication channels:"
+msgstr ""
+
+msgid "Frequently Asked Questions"
+msgstr ""
+
+msgid "How is Liberapay funded?"
+msgstr ""
+
+#, python-brace-format
+msgid "Liberapay is funded {0}on Liberapay{1}."
+msgstr ""
+
+msgid "Who can use Liberapay?"
+msgstr ""
+
+msgid "In theory, anyone who has a bank account. In practice, payments may not work depending on where you live. Please contact us if you encounter any problems."
+msgstr ""
+
+msgid "Can I make a one-time donation?"
+msgstr ""
+
+msgid "Liberapay is designed for long-term stable funding and only supports recurring gifts."
+msgstr ""
+
+msgid "What are the differences between Liberapay and other recurrent crowdfunding platforms like Patreon?"
+msgstr ""
+
+msgid "Liberapay is only for donations, meaning that transactions must not be linked to a contract nor a promise of recompense."
+msgstr ""
+
+msgid "Liberapay is an open project structured around a non-profit organization, which sets it apart from commercial platforms like Patreon and Tipeee."
+msgstr ""
+
+msgid "Unlike other non-profit platforms, Liberapay is neutral. You can create an account without having to wait for us to approve it, and we won't kick you out unless you break the law or the terms of service."
+msgstr ""
+
+#, python-brace-format
+msgid "If you'd like more details, the snowdrift.coop folks have compiled {0}a big list{1} of crowdfunding platforms and the differences between them."
+msgstr ""
+
+msgid "Does Liberapay respect financial regulations?"
+msgstr ""
+
+msgid "Yes. Liberapay is based in France and complies with the European Union's financial regulations. Our payment processors are all properly licensed, and they help us block fraud, money laundering, and terrorism financing."
+msgstr ""
+
+msgid "What are the payment processing fees?"
+msgstr ""
+
+msgid "Is there a minimum or maximum amount I can give or receive?"
+msgstr ""
+
+#, python-brace-format
+msgid "There are no restrictions on the total amount you can give or receive, but for legal reasons you will need to provide identity documents if you give more than {0}, or receive more than {1}, per year."
+msgstr ""
+
+#, python-brace-format
+msgid "The minimum you can give any user is {0}. To minimize processing fees, we charge your credit card at least {1} at a time (the money is stored in your Liberapay wallet and transferred to others during Payday)."
+msgstr ""
+
+#, python-brace-format
+msgid "The maximum you can give any one user is {0} per week. This helps to stabilize income by reducing how dependent it is on a few large patrons."
+msgstr ""
+
+msgid "Do I have to pay taxes on the income I receive from Liberapay?"
+msgstr ""
+
+msgid "We don't know, it's up to you to figure out your country's tax rules."
+msgstr ""
+
+msgid "Are donations through Liberapay tax-deductible?"
+msgstr ""
+
+msgid "Probably not, but it depends on the tax rules of your country."
+msgstr ""
+
+msgid "Why did my income decrease?"
+msgstr ""
+
+msgid "If your income decreased, one of the following happened:"
+msgstr ""
+
+msgid "A donor to you intentionally decreased or zeroed their donation to you, or their account was closed."
+msgstr ""
+
+msgid "A donor to you had insufficient funds in their Liberapay wallet to fund their donation to you."
+msgstr ""
+
+msgid "You can get updates from us on the following social networks:"
+msgstr ""
+
+#, python-brace-format
+msgid "You can also follow the {1}development of the Liberapay software{0}, the {2}adventures of the Liberapay legal entity{0}, and the {3}general discussions of the Liberapay team{0}."
+msgstr ""
+
+msgid "What is Liberapay?"
+msgstr ""
+
+msgid "Liberapay is a way to donate money recurrently to people whose work you appreciate."
+msgstr ""
+
+#, python-brace-format
+msgid "Payments come with no strings attached. You don't know exactly who is giving to you, and donations are capped at {0} per week per donor to dampen undue influence."
+msgstr ""
+
+msgid "Donations are public. By default, the total amount you give and the total amount you receive are public (you can opt out of sharing this info)."
+msgstr ""
+
+#, python-brace-format
+msgid "Liberapay does not take a cut of payments, the service is funded by the donations to {1}its own account{0}. So, recipients get the full value of the donations, but there are {2}payment processing fees{0} when moving money in or out of Liberapay."
+msgstr ""
+
+#, python-brace-format
+msgid "Liberapay is an open project, you can help us {1}translate it{0}, {2}improve its code{0}, and {3}manage its legal entity{0}. If you do so you'll be able to join {4}the Liberapay team{0} and receive a share of the money that our users donate to keep the service running."
+msgstr ""
+
+msgid "Why should you donate?"
+msgstr ""
+
+msgid "Who is Liberapay?"
+msgstr ""
+
+#, python-brace-format
+msgid "Liberapay is a non-profit organization {0}founded in 2015 in France{1} by {2} and {3}."
+msgstr ""
+
+msgid "Legal Information"
+msgstr ""
+
+msgid "This website is managed by Liberapay, a non-profit organization legally founded in 2015 in France."
+msgstr ""
+
+msgid "Liberapay is registered as a distributor of e-money in the European Union. With the help of our partners we monitor transactions for possible fraud, money laundering, and terrorism financing, as required by financial regulations."
+msgstr ""
+
+msgid "Postal address:"
+msgstr ""
+
+#, python-brace-format
+msgid "This website is hosted on {0} by:"
+msgstr ""
+
+#, python-brace-format
+msgid "Phone number: {0}"
+msgstr ""
+
+#, python-brace-format
+msgid "The publication director is Liberapay's legal representative, currently {0}."
+msgstr ""
+
+msgid "Terms of Service"
+msgstr ""
+
+msgid "Terms of Use of the MangoPay Electronic Money"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} is our payments partner, you have to accept their terms of service to be able to fully use Liberapay."
+msgstr ""
+
+msgid "Sign In"
+msgstr ""
+
+msgid "You need to log in to access this page."
+msgstr ""
+
+msgid "Quarantine"
+msgstr ""
+
+msgid "Concretely, you are prevented from withdrawing the quarantined money from your Liberapay account to your bank account."
+msgstr ""
+
+msgid "Chargebacks"
+msgstr ""
+
+msgid "If despite our fraud prevention efforts you receive money whose origin is revealed to be fraudulent, it falls on you to pay it back."
+msgstr ""
+
+msgid "Safety"
+msgstr ""
+
+msgid "We guarantee that the funds you put in our custody will not be lost in case of bankruptcy, whether it affects us or a third party to whom we have delegated the custody of the funds."
+msgstr ""
+
+msgid "Wallets"
+msgstr ""
+
+msgid "A user's money is held in their wallets. We currently only support one wallet per user, and only one currency (the euro) in that wallet."
+msgstr ""
+
+#, python-brace-format
+msgid "Payday is when donations are actually executed. It's a program ({0}this one{1}) that we run every Wednesday."
+msgstr ""
+
+#, python-brace-format
+msgid "Liberapay was launched {0} ago and has {1} users."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} is escrowed within Liberapay."
+msgstr ""
+
+#, python-brace-format
+msgid "The last payday was {0} ago and transferred {1} between {2} users."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} participants gave money."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} received money."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} did both."
+msgstr ""
+
+#, python-brace-format
+msgid "On average, people who donate give {0} each to one other user."
+msgid_plural "On average, people who donate give {0} each to {n} other users."
+msgstr[0] ""
+
+msgid "Total Users"
+msgstr ""
+
+msgid "Anyone who's ever created an account on Liberapay"
+msgstr ""
+
+msgid "Active Users"
+msgstr ""
+
+msgid "Users that gave and/or received money within Liberapay (per week)"
+msgstr ""
+
+msgid "Weekly Gifts (€)"
+msgstr ""
+
+msgid "Money transferred within Liberapay (per week)"
+msgstr ""
+
+msgid "Deposits (€)"
+msgstr ""
+
+msgid "Money moved into Liberapay"
+msgstr ""
+
+msgid "Withdrawals (€)"
+msgstr ""
+
+msgid "Money moved out of Liberapay"
+msgstr ""
+
+msgid "A Liberapay team coordinates donations from multiple donors to multiple donees. Donors choose how much they want to give, donees decide how to share the money, Liberapay computes and executes the transfers from donors to donees."
+msgstr ""
+
+msgid "Teams are for peer-to-peer donations, they can't be used by a legal entity to distribute donations to its members."
+msgstr ""
+
+msgid "Creating a team"
+msgstr ""
+
+#, python-brace-format
+msgid "You need to {0}sign into your own account{1} first."
+msgstr ""
+
+msgid "Becoming a team member"
+msgstr ""
+
+msgid "Once you have contributed to a team's project, ask its members to invite you. Don't forget to tell them what your username is."
+msgstr ""
+
+msgid "Sharing the money"
+msgstr ""
+
+msgid "Teams don't have a hierarchy, all their members are equal and set their own take."
+msgstr ""
+
+#, python-brace-format
+msgid "You can change your takes from {0}your teams dashboard{1}. It contains tables that show the nominal takes of all members for the next and previous payday, as well as an estimate of the actual amounts of money they'll receive in the next payday."
+msgstr ""
+
+msgid "The nominal takes are the raw numbers that the members input themselves, the actual takes are computed by the system: first it sums up the nominal takes, then it computes the percentage that each take represents, and finally it applies those percentages to the available income. Nominal takes also act as maximums: the actual takes are never higher than the nominal ones, even if additional income is available."
+msgstr ""
+
+msgid "Regulation of take amounts"
+msgstr ""
+
+msgid "Nominal takes are throttled, they can't be raised higher than a maximum computed based on the nominal takes at the time of the previous payday. This regulation is meant to reduce the risk of abuse by ill-intentioned team members."
+msgstr ""
+
+msgid "The exact limit is the maximum of these four values: the number 1, two times the member's take in the previous payday, the member's take in the previous payday + a proportional share of any unused income, the median take in the previous payday."
+msgstr ""
+
+msgid "Removing team membership"
+msgstr ""
+
+#, python-brace-format
+msgid "You can leave a team from {0}your teams dashboard{1}."
+msgstr ""
+
+msgid "Kicking a member out of a team is not implemented yet. Please contact support with evidence that the member needs to be kicked out and that there is consensus on that among the other members."
+msgstr ""
+
+msgid "Start a new community"
+msgstr ""
+
+#, python-brace-format
+msgid "There is {n} community on Liberapay."
+msgid_plural "There are {n} communities on Liberapay."
+msgstr[0] ""
+
+msgid "Search communities"
+msgstr ""
+
+msgid "Popular Communities"
+msgstr ""
+
+msgid "Top Communities In Your Language"
+msgstr ""
+
+msgid "Sorry, we haven't found any. Why don't you start one?"
+msgstr ""
+
+msgid "Liberapay provides several ways of finding great people to donate to:"
+msgstr ""
+
+msgid "Explore Communities"
+msgstr ""
+
+msgid "Communities allow you to find people that work on things you care about. You can also subscribe to their newsletters to stay informed."
+msgstr ""
+
+msgid "Explore Teams"
+msgstr ""
+
+msgid "A team is a group of users working on a specific project."
+msgstr ""
+
+msgid "Explore Pledges"
+msgstr ""
+
+msgid "Liberapay allows you to pledge to donate to people who haven't joined the site yet. The donation will automatically start if they sign up to receive it. We'll send you a notification when that happens."
+msgstr ""
+
+msgid "Recent pledges"
+msgstr ""
+
+msgid "There are no pledges right now."
+msgstr ""
+
+msgid "Make a pledge"
+msgstr ""
+
+msgid "Do you have someone in mind?"
+msgstr ""
+
+msgid "We can help you find pledgees if you connect your accounts:"
+msgstr ""
+
+#, python-brace-format
+msgid "A team allows members of a project to receive money and share it, without having to set up a legal entity. {0}Learn more…{1}"
+msgstr ""
+
+#, python-brace-format
+msgid "There is {n} team on Liberapay:"
+msgid_plural "There are {n} teams on Liberapay:"
+msgstr[0] ""
+
+msgid "Create a team"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} community settings"
+msgstr ""
+
+msgid "Liberapay allows you to internationalize your texts. Use the selector below to switch between languages."
+msgstr ""
+
+msgid "Short description"
+msgstr ""
+
+msgid "Sidebar text"
+msgstr ""
+
+#, python-brace-format
+msgid "This community was created {0} ago and has {n} member."
+msgid_plural "This community was created {0} ago and has {n} members."
+msgstr[0] ""
+
+#, python-brace-format
+msgid ""
+"Are you a contributor in the {0} community? Then join it on Liberapay!\n"
+"Soon you'll be able to advertise your community projects here and post status updates about your work."
+msgstr ""
+
+msgid "Join"
+msgstr "참여하기"
+
+msgid "New Members"
+msgstr "새 참여자"
+
+msgid "Community newsletters will help you stay informed about what's going on and which projects need support. They're not operational yet but you can already subscribe."
+msgstr ""
+
+msgid "Unsubscribe"
+msgstr ""
+
+msgid "Subscribe"
+msgstr ""
+
+#, python-brace-format
+msgid "{n} subscriber"
+msgid_plural "{n} subscribers"
+msgstr[0] ""
+
+msgid "Use underscores (_) instead of spaces. All unicode alphanumeric characters are allowed, as well as dots (.) and dashes (-)."
+msgstr ""
+
+#, python-brace-format
+msgid "Maximum length is {0}."
+msgstr ""
+
+msgid "Language of the name"
+msgstr ""
+
+msgid "Liberapay is a recurrent donations platform."
+msgstr "Liberapay는 지속적인 기부 플랫폼입니다."
+
+msgid "Learn more"
+msgstr "자세히 알아보기"
+
+msgid "Follow us"
+msgstr "팔로우하세요"
+
+#, python-brace-format
+msgid "We currently have {0} users donating {1} per month."
+msgstr "현재 {0}명의 사용자가 매월 {1} 만큼을 기부하고 있습니다."
+
+msgid "Receive"
+msgstr ""
+
+msgid "Are you a creator of commons? Do you make free art, spread free knowledge, write free software?"
+msgstr ""
+
+msgid "Yes? Then Liberapay is for you! Create your account, fill your profile, and ask your audience to financially support your work."
+msgstr ""
+
+msgid "Join us"
+msgstr "가입하기"
+
+#, python-brace-format
+msgid "You receive {0} per week."
+msgstr "매주 {0}만큼을 받습니다."
+
+#, python-brace-format
+msgid "You are currently refusing donations, you can change that {0}on your profile{1}."
+msgstr "기부를 받지 않고 있습니다. 프로필{1} 에서 해당 사항을 변경{0} 할 수 있습니다."
+
+#, python-brace-format
+msgid "Congratulations, you have reached your goal of receiving {0} per week!"
+msgstr "축하합니다. 매주 {0} 만큼 받는 목표를 이루었습니다!"
+
+msgid "We need to know who you are before we can legally start to collect money for you."
+msgstr "법적인 문제로 인하여 당신을 위해 자금을 수집하기 전에 당신에 대해 알아야 합니다."
+
+msgid "Fill identity form"
+msgstr "신원 정보 입력"
+
+msgid "To receive money, do something awesome and then tell people about it:"
+msgstr "돈을 받으려면, 무언가 좋은 일을 한 다음에 사람들에게 그에 대해 알려주세요:"
+
+#, python-brace-format
+msgid "{0}Fill out your profile{1}."
+msgstr "프로필{1} 을 채우세요 {0}."
+
+#, python-brace-format
+msgid "{0}Embed our widgets{1} on your blog/website."
+msgstr "블로그나 웹사이트에 위젯 {1} 삽입하기{0}."
+
+msgid "Contact the people who benefit from your work and ask them to support you."
+msgstr "당신의 작업으로 수익을 볼 사람에게 연락해서 당신을 지원해 달라고 요청하세요."
+
+msgid "Why use Liberapay?"
+msgstr "왜 Liberapay를 써야 합니까?"
+
+msgid "It's easy"
+msgstr "간단합니다"
+
+msgid "Liberapay makes it easy to donate and receive money recurrently, you'll only need a few minutes to get started. No Paypal account needed."
+msgstr "Liberapay는 기부금의 전달을 매끄럽게 관리하도록 도와주며, 시작하는 데는 몇 분밖에 걸리지 않습니다. PayPal 계정이 필요 없습니다."
+
+msgid "It's economical"
+msgstr "경제적입니다"
+
+#, python-brace-format
+msgid "We don't take a cut on your donations, and our {0}payment processor's fees{1} are among the lowest in the world."
+msgstr "저희는 기부금에서 단 한푼도 떼어가지 않으며, 저희의 {0}결제 대행사 수수료{1}는 세계 최저율에 속합니다."
+
+msgid "It's open"
+msgstr "열려 있습니다"
+
+#, python-brace-format
+msgid "Liberapay is run transparently by a {1}non-profit organization{0}, its {2}source code{0} is public."
+msgstr "Liberapay는 {1}비영리 기구{0}에 의해 투명하게 운영되며, {2}소스 코드{0}는 공개되어 있습니다."
+
+msgid "Sponsors"
+msgstr "스폰서"
+
+#, python-brace-format
+msgid "We welcome donations from businesses and nonprofits. If you have any questions, don't hesitate to {0}contact us{1}."
+msgstr "저희는 기업과 비영리기구의 기부를 환영합니다. 궁금한 점이 있다면, {0}연락해 주세요{1}."
+
+#, python-brace-format
+msgid "We currently have {n} sponsor, this section is our way of thanking them."
+msgid_plural "We currently have {n} sponsors, this section is our way of thanking them."
+msgstr[0] ""
+
+msgid "The list below is rotated pseudorandomly."
+msgstr "아래의 목록은 반자동적으로 순환됩니다."
+
+msgid "This section is meant to thank our sponsors, but we don't have any yet. That means your organization could be the first!"
+msgstr "이 문단은 후원사에게 감사의 뜻을 나타내기 위해 헌액된 문단이지만, 아직 후원사가 없습니다. 첫 후원사가 되어주세요!"
+
+msgid "Recent Activity"
+msgstr "최근 활동"
+
+#, python-brace-format
+msgid "Someone created a new team {0} ago."
+msgstr "누군가가 {0} 전에 새 팀을 생성했습니다."
+
+#, python-brace-format
+msgid "Someone joined Liberapay {0} ago."
+msgstr "누군가가 {0} 전에 Liberapay에 가입했습니다."
+
+#, python-brace-format
+msgid "Someone created a new community {0} ago."
+msgstr "누군가가 {0} 전에 새 커뮤니티를 생성했습니다."
+
+#, python-brace-format
+msgid "Payday was run {0} ago and transferred {1}."
+msgstr "지불처리가 {0} 전에 진행되었으며, {1} 만큼이 결제되었습니다."
+
+msgid "Upcoming Features"
+msgstr "새로 도입될 기능들"
+
+msgid "The ability to list your projects on your profile and link them to the relevant communities."
+msgstr "프로필에 프로젝트를 나열하고, 관련된 커뮤니티를 링크하는 기능."
+
+msgid "Communication between donors and donees, through project status updates that will also be aggregated into community newsletters."
+msgstr "커뮤니티 소식지와 연동되는 프로젝트 상태 업데이트를 통한 기부하는 사람과 기부받는 사람 간의 연락 채널."
+
+msgid "Total giving amount: you'll choose how much you want to give per week, and we'll compute each of your donations accordingly."
+msgstr "총 기부하는 금액: 기부할 최고 금액을 설정하면, 저희가 기부액을 적절히 계산하겠습니다."
+
+msgid "Additional payment methods: SEPA direct debits, more types of cards, other direct debit schemes."
+msgstr "추가 지불 방식: SEPA 계좌 입금, 더 많은 카드 종류, 다른 현금 입금."
+
+msgid "and more…"
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"We were unable to determine if you are a member of the {0} team on {1}.\n"
+"\n"
+"Please {2}check that you gave us the necessary permissions{3}."
+msgstr ""
+
+#, python-brace-format
+msgid "Are you really an administrator of the {0} team?"
+msgstr ""
+
+#, python-brace-format
+msgid "Your attempt to claim this account failed because you're logged into {0} as someone who isn't an administrator of the {1} team. Please sign out and {2}try again{3}."
+msgstr ""
+
+#, python-brace-format
+msgid "Are you really {0}?"
+msgstr ""
+
+#, python-brace-format
+msgid "Your attempt to claim this account failed because you're logged into {0} as someone else. Please sign out and {1}try again{2}."
+msgstr ""
+
+#, python-brace-format
+msgid "{0} is a private team"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} is a big team"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} is a team with {n} public member"
+msgid_plural "{0} is a team with {n} public members"
+msgstr[0] ""
+
+#, python-brace-format
+msgid "A Liberapay user has pledged to donate {0} per week to {1}."
+msgid_plural "{n} Liberapay users have pledged to donate a total of {0} per week to {1}."
+msgstr[0] ""
+
+msgid "Explore pledges"
+msgstr ""
+
+#, python-brace-format
+msgid "Profile on {0}"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} has opted out of Liberapay"
+msgstr ""
+
+#, python-brace-format
+msgid "If you are an administrator of this {0} team account, you can unlock it to allow people to pledge tips to your team on Liberapay."
+msgstr ""
+
+#, python-brace-format
+msgid "If you are {0} on {1}, you can unlock your account to allow people to pledge tips to you on Liberapay."
+msgstr ""
+
+msgid "Unlock"
+msgstr ""
+
+#, python-brace-format
+msgid "Are you {0}?"
+msgstr ""
+
+#, python-brace-format
+msgid "Are you an administrator of this {0} team account? Connect it to your Liberapay account."
+msgstr ""
+
+msgid "Connect team account"
+msgstr ""
+
+msgid "We never collect money for you unless you join."
+msgstr ""
+
+#, python-brace-format
+msgid "Connect this {0} account to your Liberapay profile."
+msgstr ""
+
+msgid "Liberapay is a way to thank and support your favorite artists, musicians, writers, programmers, etc. by setting up a small weekly cash gift to them."
+msgstr ""
+
+msgid "Don't like what you see?"
+msgstr ""
+
+#, python-brace-format
+msgid "If you are an owner of this {0} account, you can explicitly opt out of Liberapay by locking it. We don't allow new pledges to locked accounts."
+msgstr ""
+
+msgid "Lock"
+msgstr ""
+
+msgid "declines gifts"
+msgstr ""
+
+msgid "accepts gifts"
+msgstr ""
+
+msgid "opted out of Liberapay"
+msgstr ""
+
+msgid "hasn't joined Liberapay yet"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} returned this error message: {1}"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} returned an error, please try again later."
+msgstr "{0} 오류가 발생하였습니다. 다음에 다시 시도해 주세요."
+
+msgid "Friend Finder"
+msgstr ""
+
+#, python-brace-format
+msgid "Note: privacy settings may prevent Liberapay from seeing some of your {0} friends."
+msgstr ""
+
+#, python-brace-format
+msgid "Please refresh your {0} connection to find your friends from there."
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+#, python-brace-format
+msgid "Connect your {0} account to find your friends from there."
+msgstr ""
+
+msgid "Connect"
+msgstr ""
+
+msgid "No friends found."
+msgstr ""
+
+#, python-brace-format
+msgid "You have {n} friend on {0}."
+msgid_plural "You have {n} friends on {0}."
+msgstr[0] ""
+
+msgid "On Liberapay?"
+msgstr ""
+
+msgid "Receives"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "hidden"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} doesn't accept donations"
+msgstr ""
+
+msgid "Which account?"
+msgstr ""
+
+#, python-brace-format
+msgid "Please enter the name of the {0} account you would like to connect:"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} username"
+msgstr ""
+
+msgid "Please Confirm"
+msgstr ""
+
+#, python-brace-format
+msgid "{0} is connected to {1} on Liberapay."
+msgstr ""
+
+msgid "Transfer it?"
+msgstr ""
+
+msgid "How the accounts are now"
+msgstr ""
+
+msgid "How the accounts will be after the transfer"
+msgstr ""
+
+msgid "Abandoned:"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Sorry, we didn't find anything matching your query."
+msgstr "요청하신 내용을 찾을 수 없습니다."
+
+msgid "Whose work do you appreciate?"
+msgstr ""
+
+msgid "Found a matching username"
+msgid_plural "Found matching usernames"
+msgstr[0] "일치하는 사용자 이름 존재"
+
+msgid "Found a matching community name"
+msgid_plural "Found matching community names"
+msgstr[0] "일치하는 커뮤니티 이름 찾음"
+
+msgid "Found a matching user statement"
+msgid_plural "Found matching user statements"
+msgstr[0] ""
+
+msgid "Didn't find who you were looking for?"
+msgstr "찾고 있는 내용이 없나요?"
+
+msgid "You can also pledge to people who haven't joined Liberapay yet:"
+msgstr ""
+
+msgid "Sign Out"
+msgstr "로그아웃"
+
+msgid "Sign Up"
+msgstr "회원 가입"
+
+msgid "Create your account"
+msgstr "사용자 계정 만들기"
+
+#, python-brace-format
+msgid "You are already logged in as {0}."
+msgstr "{0} 계정으로 로그인 되어 있습니다."
+
