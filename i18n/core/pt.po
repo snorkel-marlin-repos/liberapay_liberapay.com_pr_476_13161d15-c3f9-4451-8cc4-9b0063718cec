@@ -1346,8 +1346,8 @@ msgstr ""
 msgid "Export History"
 msgstr "Exporte o Histórico"
 
-msgid "preparing"
-msgstr ""
+msgid "pre"
+msgstr "pre"
 
 msgid "pending"
 msgstr "pendente"

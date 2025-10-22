@@ -1351,7 +1351,7 @@ msgstr ""
 msgid "Export History"
 msgstr "Storia Export"
 
-msgid "preparing"
+msgid "pre"
 msgstr "in preparazione"
 
 msgid "pending"
